@@ -58,4 +58,4 @@ INSERT IGNORE INTO `educations`
 VALUES
   (1, 'SMA Negeri 1 Magelang', 'Ilmu Pengetahuan Alam', '2018 - 2021', 'Magelang, Jawa Tengah', 'Aktif di klub atletik sekolah dan mulai rutin mengikuti latihan lari jarak menengah.', 1),
   (2, 'SMP Negeri 1 Magelang', 'Sekolah Menengah Pertama', '2015 - 2018', 'Magelang, Jawa Tengah', 'Mulai mengenal olahraga endurance melalui kegiatan ekstrakurikuler dan lomba antar sekolah.', 2),
-  (3, 'SD Negeri 1 Magelang', 'Sekolah Dasar', '2009 - 2015', 'Magelang, Jawa Tengah', 'Dasar pembentukan kebiasaan aktif bergerak, bermain olahraga, dan berpartisipasi dalam kegiatan tim.', 3);
+  (3, 'SD Negeri 1 Magelang', 'Sekolah Dasar', '2007 - 2015', 'Magelang, Jawa Tengah', 'Dasar pembentukan kebiasaan aktif bergerak, bermain olahraga, dan berpartisipasi dalam kegiatan tim.', 3);

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder foto profil Royyan</title>
+  <desc id="desc">Ilustrasi profil sederhana dengan palet warna merah dan oranye.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7F4"/>
+      <stop offset="1" stop-color="#F8F9FA"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E35252"/>
+      <stop offset="0.55" stop-color="#EC5F4A"/>
+      <stop offset="1" stop-color="#FC9E42"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="620" rx="34" fill="url(#bg)"/>
+  <circle cx="420" cy="92" r="78" fill="#FC9E42" opacity=".14"/>
+  <circle cx="72" cy="548" r="126" fill="#E35252" opacity=".08"/>
+  <circle cx="260" cy="218" r="94" fill="url(#accent)"/>
+  <path d="M118 620c12-154 76-226 142-226s130 72 142 226H118z" fill="url(#accent)"/>
+  <path d="M191 199c18-45 50-68 96-68 40 0 73 20 92 57-24-15-50-23-78-23-46 0-82 16-110 34z" fill="#171C26" opacity=".88"/>
+  <path d="M167 298c18 26 53 41 93 41s75-15 93-41c-12 57-52 92-93 92s-81-35-93-92z" fill="#FFFFFF" opacity=".86"/>
+  <circle cx="226" cy="222" r="7" fill="#171C26"/>
+  <circle cx="294" cy="222" r="7" fill="#171C26"/>
+  <path d="M230 261c18 14 42 14 60 0" fill="none" stroke="#171C26" stroke-width="6" stroke-linecap="round"/>
+  <text x="260" y="554" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="4">ROYYAN</text>
+</svg>

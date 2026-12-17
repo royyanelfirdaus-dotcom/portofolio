@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EC5F4A"/>
+      <stop offset="100%" stop-color="#FC9E42"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="#FFF7F2"/>
+  <circle cx="620" cy="150" r="85" fill="url(#g3)" opacity="0.85"/>
+  <path d="M0 360 Q180 280 390 340 T800 310 L800 540 L0 540 Z" fill="#FDE4D8"/>
+  <path d="M0 430 Q260 390 500 435 T800 405 L800 540 L0 540 Z" fill="url(#g3)" opacity="0.25"/>
+  <g transform="translate(80,70)">
+    <rect width="230" height="40" rx="20" fill="url(#g3)"/>
+    <text x="115" y="25" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">SUNDAY LONG RUN • 21K</text>
+  </g>
+  <text x="400" y="295" text-anchor="middle" fill="#1E293B" font-family="sans-serif" font-size="62" font-weight="800">21.1 KM</text>
+  <text x="400" y="335" text-anchor="middle" fill="#64748B" font-family="sans-serif" font-size="20" font-weight="600">SUNRISE PACE &amp; ENDURANCE</text>
+</svg>

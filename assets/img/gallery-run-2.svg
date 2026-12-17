@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E35252"/>
+      <stop offset="55%" stop-color="#EC5F4A"/>
+      <stop offset="100%" stop-color="#FC9E42"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="#F8F9FA"/>
+  <rect x="40" y="90" width="720" height="360" rx="28" fill="#FFFFFF" stroke="#ECEFF4" stroke-width="2"/>
+  <path d="M90 360 L710 360" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 388 L710 388" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 416 L710 416" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 330 C210 330, 240 190, 340 190 C440 190, 470 280, 560 280 C630 280, 665 160, 700 155" stroke="url(#g2)" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <circle cx="340" cy="190" r="12" fill="#E35252"/>
+  <circle cx="560" cy="280" r="12" fill="#FB7B52"/>
+  <circle cx="700" cy="155" r="14" fill="#FC9E42"/>
+  <rect x="80" y="130" width="210" height="40" rx="20" fill="url(#g2)"/>
+  <text x="185" y="155" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">TRACK INTERVAL • 4:06/KM</text>
+</svg>

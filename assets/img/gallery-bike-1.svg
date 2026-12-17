@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="b1" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E35252"/>
+      <stop offset="50%" stop-color="#EC5F4A"/>
+      <stop offset="100%" stop-color="#FC9E42"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="#F8F9FA"/>
+  <circle cx="400" cy="270" r="190" fill="url(#b1)" opacity="0.09"/>
+  <g transform="translate(215,175)">
+    <circle cx="80" cy="145" r="64" stroke="url(#b1)" stroke-width="12" fill="none"/>
+    <circle cx="290" cy="145" r="64" stroke="#1E293B" stroke-width="12" fill="none"/>
+    <path d="M80 145 L165 65 L255 65 L290 145 M165 65 L185 145 L80 145 M185 145 L255 65" stroke="#1E293B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M250 40 L282 40 C295 40 295 62 280 62" stroke="url(#b1)" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M142 52 L176 52" stroke="url(#b1)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <rect x="44" y="42" width="198" height="36" rx="18" fill="url(#b1)"/>
+  <text x="143" y="65" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="700">PELOTON • 33.5 KM/H</text>
+</svg>
